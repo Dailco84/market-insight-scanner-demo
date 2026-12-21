@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Market Insight Scanner · Sample dashboard</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./demo.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="33" height="33" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/><path d="M7 21l6-8 5 5 8-11M21 7h5v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Market Insight Scanner</div>
+<nav><button data-tab="markets" class="active">Markets</button><button data-tab="journal">Trade journal</button><button data-tab="history">Daily history</button></nav>
+<button id="account">About this demo</button>
+</div></header>
+<main class="wrap">
+<div class="top"><div><div class="eyebrow">INTERACTIVE DEMO &nbsp; / &nbsp; FICTIONAL DATA</div><h1 id="heading">Market scanner</h1></div>
+<div class="actions"><span class="badge yes">Sample data</span><button class="primary" id="reset">Reset demo</button></div></div>
+<section class="metrics" id="metrics" aria-label="Paper trading summary"></section>
+<div class="line"><span id="stamp">Sample markets only · No live prices or real orders</span><button class="link" id="how">How it works ⓘ</button></div>
+<div id="warning" role="status"></div>
+<section class="panel">
+<div id="filters">
+<label class="search"><span>Search markets</span><input type="search" id="search" placeholder="Market, city or ticker"></label>
+<label>Min. implied<select id="min"><option>60%</option><option>70%</option><option selected>80%</option><option>90%</option><option>95%</option></select></label>
+<label>Max. spread<select id="spread"><option>1¢</option><option>2¢</option><option selected>3¢</option><option>5¢</option><option>10¢</option></select></label>
+<label>24h volume<select id="volume"><option>1+</option><option selected>100+</option><option>500+</option><option>1000+</option><option>10000+</option></select></label>
+<label>Forecast<select id="model"><option>All markets</option><option>GFS available</option><option>28+ agree</option></select></label>
+<label>Sort by<select id="sort"><option>Model support</option><option>Highest implied</option><option>Closing soon</option><option>Most traded</option></select></label>
+</div>
+<div class="line tabletitle"><h2 id="count">Sample markets</h2><span id="caption"></span></div>
+<div id="table" class="scroll"></div>
+</section>
+<footer><span>Independent educational demo · No connection to any exchange or trading account.</span>
+<span>All names, prices, forecasts and returns are illustrative.</span></footer>
+</main>
+<dialog id="modal"><div class="dialoghead"><h2 id="dialogtitle"></h2><button id="close" aria-label="Close">×</button></div><div id="body"></div><p id="error" role="alert"></p></dialog>
+</body></html>
