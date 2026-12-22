@@ -23,7 +23,7 @@ function render() {
     + metric('Open exposure', money(pending.reduce((s,r) => s+r.cost+r.fee,0)), pending.length + ' unsettled events')
     + metric('Win rate on sample day', pct(today.wins,today.decided), today.wins + ' of ' + today.decided + ' decided')
     + metric('Est. fees on sample day', money(today.fees), today.entries + ' sample entries');
-  $('heading').textContent = {markets:'Market scanner',journal:'Trade journal',history:'Daily history'}[tab];
+  $('heading').textContent = {markets:'Market research',journal:'Trade journal',history:'Daily history'}[tab];
   $('filters').hidden = tab !== 'markets';
   if (tab === 'markets') markets(scan, book);
   if (tab === 'journal') journal(book);
