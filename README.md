@@ -1,4 +1,4 @@
-# Market Insight Scanner demo
+# Brier Peak Capital demo
 
 [Explore the interactive dashboard](https://dailco84.github.io/market-insight-scanner-demo/)
 
